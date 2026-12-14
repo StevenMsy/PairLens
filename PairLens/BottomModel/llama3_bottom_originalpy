@@ -1,0 +1,13 @@
+"""Frozen first decoder for Llama 3 checkpoints."""
+
+from transformers.models.llama.configuration_llama import LlamaConfig
+from transformers.models.llama.modeling_llama import LlamaModel
+
+from PairLens.BottomModel.deepseekv31_bottom_original import load_dense_first_decoder
+
+
+def load_bottom(model_path, *, dtype, device):
+    return load_dense_first_decoder(
+        model_path, LlamaConfig, LlamaModel, dtype=dtype, device=device,
+        attn_implementation="sdpa",
+    )
