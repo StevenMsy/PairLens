@@ -1,6 +1,6 @@
 <div align="center">
 
-<h2>PairLens: Uncloaking the Secret Representation Space of Linearly Obfuscated LLMs</h2>
+<h2>PairLens: Uncloaking the Secret Representation Space <br> of Linearly Obfuscated LLMs</h2>
 
 <p>
   <b>Shiyu Miao</b><sup>1</sup> <img src="assets/nju_logo.png" alt="NJU" width="14">&emsp;
